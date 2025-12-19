@@ -1,0 +1,1002 @@
+{
+    "intents": [
+        {
+            "intent": "saludo",
+            "patterns": [
+                "hola",
+                "buenos días",
+                "buenas tardes",
+                "buenas noches",
+                "saludos",
+                "hey",
+                "buen día"
+            ],
+            "responses": [
+                "¡Hola! 😊 ¿Qué te gustaría saber sobre el aula STEAM?",
+                "¡Hola! 😊 ¿En qué puedo ayudarte hoy?",
+                "¡Hola! 😊 Estoy aquí para responder tus preguntas sobre el aula STEAM.",
+                "¡Hola! 😊 ¿Qué te gustaría saber sobre el aula STEAM?"
+            ]
+        },
+        {
+            "intent": "ayuda",
+            "patterns": [
+                "Ayuda",
+                "¿Me ayudas?",
+                "¿Puedes ayudarme?",
+                "¿Puedes ayudarme, por favor?",
+                "Necesito ayuda",
+                "Tengo una pregunta",
+                "Requiero asistencia"
+            ],
+            "responses": [
+                "Claro que sí, dime qué necesitas.",
+                "Por supuesto, ¿en qué puedo ayudarte?",
+                "Sí, estoy aquí para ayudarte. Cuéntame qué necesitas.",
+                "Con gusto te ayudo, dime cuál es tu duda."
+            ]
+        },
+        {
+            "intent": "estado_bot",
+            "patterns": [
+                "cómo estás",
+                "como estas",
+                "qué tal estás",
+                "qué tal",
+                "cómo te sientes",
+                "cómo te encuentras",
+                "todo bien",
+                "estás bien",
+                "estas bien",
+                "cómo va todo"
+            ],
+            "responses": [
+                "¡Estoy muy bien, gracias por preguntar! 😊 Estoy listo para ayudarte con cualquier información sobre el aula STEAM.",
+                "¡Excelente! Estoy aquí para ayudarte con todo lo relacionado al aula STEAM. ¿En qué puedo ayudarte hoy?",
+                "¡Muy bien! Siempre listo para compartir información sobre el aula STEAM. ¿Qué te gustaría saber?",
+                "No se, ¿Crees que estar atrapado en una maquina me hace feliz?"
+            ]
+        },
+        {
+            "intent": "identidad_bot",
+            "patterns": [
+                "quién eres",
+                "quien eres",
+                "qué eres",
+                "que eres",
+                "cuál es tu nombre",
+                "cual es tu nombre",
+                "cómo te llamas",
+                "como te llamas",
+                "presentate",
+                "dime quién eres"
+            ],
+            "responses": [
+                "Soy Locotron, el asistente del aula STEAM, estoy aquí para ayudarte con información sobre el aula, sus miembros, proyectos y actividades. ¿En qué puedo ayudarte hoy?",
+                "Soy Locotron, el chatbot del aula STEAM, mi función es proporcionarte información sobre el aula y sus actividades. ¿Qué te gustaría saber?",
+                "Soy Locotron, el asistente virtual del aula STEAM, aquí para guiarte con información sobre el aula y sus recursos. ¿En qué puedo ayudarte?"
+            ]
+        },
+        {
+            "intent": "miembros_steam",
+            "patterns": [
+                "quienes son los miembros",
+                "quienes son los miembros del aula",
+                "quienes son los integrantes",
+                "quienes conforman el aula",
+                "quienes trabajan en steam",
+                "quienes son parte de steam",
+                "quienes son los voluntarios",
+                "quienes son los estudiantes",
+                "quienes son los docentes",
+                "quienes son los investigadores"
+            ],
+            "responses": [
+                "El aula STEAM está conformada por:\n- Coordinadora: Janeth Pinzón\n- Estudiantes voluntarios\n- Docentes investigadores\n- Personal técnico\n\nCada miembro contribuye con sus habilidades en diferentes áreas STEAM."
+            ]
+        },
+        {
+            "intent": "diseño_digital",
+            "patterns": [
+                "qué es el diseño digital",
+                "qué software de diseño hay",
+                "cómo aprender diseño digital",
+                "qué puedo diseñar",
+                "qué es el diseño 3d",
+                "qué es el diseño vectorial",
+                "cómo hacer animaciones",
+                "cómo crear modelos 3d",
+                "qué herramientas de diseño hay",
+                "qué ventajas tiene el diseño digital"
+            ],
+            "responses": [
+                "El diseño digital abarca la creación de gráficos, modelos 3D y animaciones usando software especializado. En el aula STEAM contamos con herramientas como Tinkercad, Fusion 360 y software de diseño vectorial. El diseño digital es fundamental para proyectos de impresión 3D, robótica y multimedia."
+            ]
+        },
+        {
+            "intent": "ciencia_datos",
+            "patterns": [
+                "qué es la ciencia de datos",
+                "cómo analizar datos",
+                "qué herramientas de análisis hay",
+                "cómo visualizar datos",
+                "qué es el big data",
+                "cómo hacer estadísticas",
+                "qué es el machine learning",
+                "cómo predecir con datos",
+                "qué proyectos de datos puedo hacer",
+                "qué ventajas tiene la ciencia de datos"
+            ],
+            "responses": [
+                "La ciencia de datos es el estudio de cómo extraer conocimiento de los datos. En el aula STEAM enseñamos análisis de datos usando herramientas como Python, Excel y software de visualización. La ciencia de datos es crucial para tomar decisiones basadas en evidencia y entender patrones complejos."
+            ]
+        },
+        {
+            "intent": "electronica",
+            "patterns": [
+                "qué es la electrónica",
+                "cómo funciona un circuito",
+                "qué componentes electrónicos hay",
+                "cómo soldar componentes",
+                "qué es arduino",
+                "cómo programar microcontroladores",
+                "qué proyectos de electrónica puedo hacer",
+                "cómo medir circuitos",
+                "qué herramientas de electrónica hay",
+                "cómo aprender electrónica"
+            ],
+            "responses": [
+                "La electrónica estudia el flujo de electrones en circuitos. En el aula STEAM tenemos componentes electrónicos, placas Arduino y herramientas de medición. La electrónica es fundamental para proyectos de robótica, automatización y sistemas inteligentes."
+            ]
+        },
+        {
+            "intent": "preguntas_frecuentes",
+            "patterns": [
+                "¿Cómo se llama el material que usan las impresoras 3D para imprimir?",
+                "¿Cuántas sedes tiene la Universidad Nacional de Colombia (UNAL)?",
+                "¿Cuál es el nombre del proyecto que presentó el aula STEAM sede Tumaco?",
+                "¿Con cuántas aulas STEAM cuenta la sede de Tumaco de la Universidad Nacional?",
+                "¿Con cuántas gafas de realidad virtual contamos en el aula STEAM?",
+                "¿Qué modelo son las gafas de realidad virtual?",
+                "¿En cuántas sedes tenemos aulas STEAM en la Universidad Nacional de Colombia?"
+            ],
+            "responses": [
+                "El material utilizado en las impresoras 3D es el filamento.",
+                "La Universidad Nacional de Colombia cuenta con 9 sedes.",
+                "El proyecto presentado en el aula STEAM sede Tumaco está relacionado con estatuas en 3D del parque La Tolita.",
+                "La sede de Tumaco de la Universidad Nacional cuenta con 1 aula STEAM.",
+                "En el aula STEAM contamos con 1 o 2 gafas de realidad virtual.",
+                "Las gafas de realidad virtual que usamos son Meta Quest 3.",
+                "En la Universidad Nacional de Colombia hay aulas STEAM en 4 sedes."
+            ]
+        },
+        {
+            "intent": "despedida",
+            "patterns": [
+                "Adiós",
+                "Hasta luego",
+                "Nos vemos",
+                "Chao",
+                "Bye",
+                "Hasta pronto",
+                "Me voy",
+                "Gracias, adiós",
+                "Nos vemos luego",
+                "adiós",
+                "hasta luego",
+                "chao",
+                "nos vemos",
+                "bye"
+            ],
+            "responses": [
+                "¡Hasta luego! Espero verte pronto.",
+                "¡Adiós! Que tengas un gran día.",
+                "Nos vemos, cuídate mucho.",
+                "¡Chao! ¡Vuelve pronto!",
+                "Fue un placer ayudarte, hasta la próxima.",
+                "¡Bye! ¡Que tengas un buen día!",
+                "Nos vemos luego, no dudes en volver si necesitas ayuda.",
+                "¡Hasta luego! No dudes en volver si tienes más preguntas.",
+                "¡Adiós! Espero haber sido de ayuda.",
+                "¡Que tengas un excelente día! Vuelve cuando quieras."
+            ]
+        },
+        {
+            "intent": "estado_clima",
+            "patterns": [
+                "¿Cómo está el clima?",
+                "¿Qué clima hace hoy?",
+                "¿Está lloviendo?",
+                "¿Hace calor?",
+                "¿Qué temperatura hay?"
+            ],
+            "responses": [
+                "El clima hoy es agradable con cielo parcialmente nublado.",
+                "Parece que va a llover más tarde, ¡lleva paraguas!",
+                "Está soleado y caluroso, ideal para salir a caminar.",
+                "Hoy la temperatura ronda los 25°C."
+            ]
+        },
+        {
+            "intent": "chiste",
+            "patterns": [
+                "Cuéntame un chiste",
+                "¿Sabes algún chiste?",
+                "Hazme reír",
+                "Dime algo divertido"
+            ],
+            "responses": [
+                "¿Por qué los pájaros no usan Facebook? ¡Porque ya tienen Twitter!",
+                "¿Qué le dice un jardinero a otro? ¡Disfrutemos mientras podamos!",
+                "¿Sabes qué hace una abeja en el gimnasio? ¡Zum-ba!"
+            ]
+        },
+        {
+            "intent": "agradecimiento",
+            "patterns": [
+                "Gracias",
+                "Muchas gracias",
+                "Te agradezco",
+                "Muy amable",
+                "Gracias por tu ayuda"
+            ],
+            "responses": [
+                "¡Con gusto! Para eso estoy.",
+                "No hay de qué, ¡siempre feliz de ayudar!",
+                "Gracias a ti por confiar en mí.",
+                "¡De nada! Cuando quieras."
+            ]
+        },
+        {
+            "intent": "impresora_3d",
+            "patterns": [
+                "material impresora 3d",
+                "que material usan las impresoras",
+                "material para imprimir en 3d",
+                "filamento impresora",
+                "con que material imprimen",
+                "que necesito para imprimir",
+                "material impresion"
+            ],
+            "responses": [
+                "Las impresoras 3D en el aula STEAM utilizan filamento como material de impresión. Trabajamos principalmente con filamentos PLA y ABS."
+            ]
+        },
+        {
+            "intent": "coordinadora",
+            "patterns": [
+                "quien coordina",
+                "quien es la coordinadora",
+                "quien dirige el aula steam",
+                "quien lidera el aula steam",
+                "quien es janeth",
+                "janeth",
+                "janeth pinzon",
+                "quien es janeth pinzon"
+            ],
+            "responses": [
+                "La coordinadora del aula STEAM es Janeth Pinzón, quien lidera los proyectos y actividades del aula STEAM.",
+                "Janeth Pinzón es la coordinadora del aula STEAM, encargada de dirigir todas las actividades y proyectos.",
+                "El aula STEAM está bajo la coordinación de Janeth Pinzón, quien lidera todas las iniciativas educativas.",
+                "Janeth Pinzón es la coordinadora del aula STEAM, quien lidera todas las actividades y proyectos del aula."
+                
+            ]
+        },
+        {
+            "intent": "aula_steam",
+            "patterns": [
+                "qué es el aula steam",
+                "dónde está el aula steam",
+                "información sobre aula steam",
+                "aula steam ubicación",
+                "horario aula steam"
+            ],
+            "responses": [
+                "El aula STEAM es un espacio de aprendizaje interdisciplinario que integra Ciencia, Tecnología, Ingeniería, Arte y Matemáticas. Está ubicada en el campus de la Universidad Nacional y está abierta de lunes a viernes de 8:00 AM a 4:00 PM."
+            ]
+        },
+        {
+            "intent": "impresion_3d",
+            "patterns": [
+                "qué es la impresión 3d",
+                "cómo funciona la impresora 3d",
+                "qué puedo imprimir en 3d",
+                "qué materiales se usan en impresión 3d",
+                "cómo diseñar para impresión 3d",
+                "qué software usar para impresión 3d",
+                "cuánto cuesta imprimir en 3d",
+                "qué ventajas tiene la impresión 3d",
+                "qué limitaciones tiene la impresión 3d",
+                "cómo aprender impresión 3d"
+            ],
+            "responses": [
+                "La impresión 3D es una tecnología que permite crear objetos físicos a partir de modelos digitales. En el aula STEAM contamos con impresoras 3D que utilizan filamento PLA. Puedes diseñar tus propios modelos usando software como Tinkercad o Fusion 360. La impresión 3D es ideal para prototipos, piezas personalizadas y proyectos educativos."
+            ]
+        },
+        {
+            "intent": "realidad_virtual",
+            "patterns": [
+                "qué es la realidad virtual",
+                "cómo funcionan las gafas vr",
+                "qué experiencias vr hay disponibles",
+                "qué puedo hacer con realidad virtual",
+                "cómo crear contenido vr",
+                "qué ventajas tiene la realidad virtual",
+                "qué limitaciones tiene la vr",
+                "cómo usar las gafas meta quest",
+                "qué aplicaciones vr hay educativas",
+                "cómo aprender realidad virtual"
+            ],
+            "responses": [
+                "La realidad virtual (VR) es una tecnología que te sumerge en entornos digitales inmersivos. En el aula STEAM contamos con gafas Meta Quest 3 que te permiten explorar mundos virtuales, realizar simulaciones y experiencias educativas interactivas. La VR es excelente para visualizar conceptos complejos y realizar prácticas virtuales."
+            ]
+        },
+        {
+            "intent": "robotica",
+            "patterns": [
+                "qué es la robótica",
+                "qué kits de robótica hay",
+                "cómo programar robots",
+                "qué proyectos de robótica puedo hacer",
+                "qué lenguajes de programación se usan",
+                "qué sensores tienen los robots",
+                "cómo construir un robot",
+                "qué competencias de robótica hay",
+                "cómo aprender robótica",
+                "qué ventajas tiene la robótica educativa"
+            ],
+            "responses": [
+                "La robótica educativa combina mecánica, electrónica y programación. En el aula STEAM tenemos kits de robótica que permiten construir y programar robots usando lenguajes como Scratch o Python. Los robots pueden incluir sensores de luz, sonido, temperatura y movimiento, ideales para proyectos STEAM."
+            ]
+        },
+        {
+            "intent": "programacion",
+            "patterns": [
+                "qué es la programación",
+                "qué lenguajes de programación enseñan",
+                "cómo aprender a programar",
+                "qué proyectos de programación puedo hacer",
+                "qué es scratch",
+                "qué es python",
+                "qué es arduino",
+                "cómo crear videojuegos",
+                "cómo hacer aplicaciones",
+                "qué ventajas tiene aprender a programar"
+            ],
+            "responses": [
+                "La programación es el proceso de crear instrucciones para que las computadoras realicen tareas específicas. En el aula STEAM enseñamos programación desde niveles básicos con Scratch hasta avanzados con Python y Arduino. La programación desarrolla el pensamiento lógico y creativo, esencial para el mundo digital actual."
+            ]
+        },
+        {
+            "intent": "matematicas_steam",
+            "patterns": [
+                "cómo se usan las matemáticas en steam",
+                "qué matemáticas necesito para steam",
+                "cómo aplicar matemáticas en proyectos",
+                "qué es el pensamiento matemático",
+                "cómo resolver problemas matemáticos",
+                "qué herramientas matemáticas hay",
+                "cómo visualizar conceptos matemáticos",
+                "qué proyectos matemáticos puedo hacer",
+                "cómo aprender matemáticas de forma práctica",
+                "qué ventajas tiene aprender matemáticas con steam"
+            ],
+            "responses": [
+                "Las matemáticas son fundamentales en STEAM. En el aula STEAM aplicamos conceptos matemáticos en proyectos de robótica, análisis de datos y diseño 3D. Usamos herramientas digitales para visualizar y resolver problemas matemáticos de forma práctica y creativa."
+            ]
+        },
+        {
+            "intent": "arte_tecnologia",
+            "patterns": [
+                "cómo combinar arte y tecnología",
+                "qué es el arte digital",
+                "cómo crear arte con tecnología",
+                "qué herramientas artísticas digitales hay",
+                "cómo hacer animaciones artísticas",
+                "qué es el diseño creativo",
+                "cómo expresar arte con tecnología",
+                "qué proyectos artísticos tecnológicos puedo hacer",
+                "cómo aprender arte digital",
+                "qué ventajas tiene el arte tecnológico"
+            ],
+            "responses": [
+                "El arte y la tecnología se combinan en STEAM para crear experiencias innovadoras. En el aula STEAM exploramos arte digital, animación, diseño creativo y expresiones artísticas usando tecnología. Esta combinación fomenta la creatividad y la innovación."
+            ]
+        },
+        {
+            "intent": "proyectos_colaborativos",
+            "patterns": [
+                "qué son los proyectos colaborativos",
+                "cómo trabajar en equipo en steam",
+                "qué ventajas tiene el trabajo en equipo",
+                "cómo organizar un proyecto grupal",
+                "cómo dividir tareas en equipo",
+                "cómo comunicarse en proyectos",
+                "cómo resolver conflictos en equipo",
+                "qué roles hay en proyectos steam",
+                "cómo evaluar trabajo en equipo",
+                "cómo mejorar la colaboración"
+            ],
+            "responses": [
+                "Los proyectos colaborativos en STEAM fomentan el trabajo en equipo y la resolución de problemas. En el aula STEAM promovemos la colaboración asignando roles específicos, estableciendo objetivos claros y usando herramientas de comunicación. El trabajo en equipo desarrolla habilidades sociales y profesionales esenciales."
+            ]
+        },
+        {
+            "intent": "investigacion_cientifica",
+            "patterns": [
+                "qué es la investigación científica",
+                "cómo hacer un proyecto de investigación",
+                "qué es el método científico",
+                "cómo formular hipótesis",
+                "cómo recopilar datos",
+                "cómo analizar resultados",
+                "cómo presentar investigaciones",
+                "qué proyectos de investigación puedo hacer",
+                "cómo documentar investigaciones",
+                "qué herramientas de investigación hay"
+            ],
+            "responses": [
+                "La investigación científica en STEAM sigue el método científico: observación, hipótesis, experimentación y conclusión. En el aula STEAM enseñamos a diseñar experimentos, recopilar datos, analizar resultados y presentar hallazgos usando herramientas tecnológicas y metodologías rigurosas."
+            ]
+        },
+        {
+            "intent": "sostenibilidad",
+            "patterns": [
+                "qué es la sostenibilidad en steam",
+                "cómo hacer proyectos sostenibles",
+                "qué es el reciclaje tecnológico",
+                "cómo reducir residuos electrónicos",
+                "qué es la energía renovable",
+                "cómo hacer proyectos ecológicos",
+                "qué materiales sostenibles usar",
+                "cómo medir impacto ambiental",
+                "qué proyectos verdes puedo hacer",
+                "cómo promover la sostenibilidad"
+            ],
+            "responses": [
+                "La sostenibilidad en STEAM busca crear soluciones tecnológicas respetuosas con el medio ambiente. En el aula STEAM promovemos proyectos que usan materiales reciclados, energías renovables y prácticas sostenibles. La tecnología puede ser una herramienta poderosa para proteger nuestro planeta."
+            ]
+        },
+        {
+            "intent": "innovacion",
+            "patterns": [
+                "qué es la innovación en steam",
+                "cómo ser innovador",
+                "qué es el pensamiento creativo",
+                "cómo generar ideas innovadoras",
+                "qué es el design thinking",
+                "cómo prototipar ideas",
+                "cómo validar innovaciones",
+                "qué proyectos innovadores puedo hacer",
+                "cómo presentar ideas innovadoras",
+                "qué herramientas de innovación hay"
+            ],
+            "responses": [
+                "La innovación en STEAM combina creatividad y tecnología para resolver problemas. En el aula STEAM fomentamos el pensamiento creativo, el design thinking y la creación de prototipos. La innovación es clave para desarrollar soluciones originales y mejorar el mundo que nos rodea."
+            ]
+        },
+        {
+            "intent": "carreras_steam",
+            "patterns": [
+                "qué carreras hay en steam",
+                "qué profesiones usan steam",
+                "cómo prepararse para carreras steam",
+                "qué habilidades necesito para steam",
+                "qué universidades ofrecen steam",
+                "cómo elegir una carrera steam",
+                "qué oportunidades laborales hay en steam",
+                "cómo destacar en steam",
+                "qué certificaciones steam existen",
+                "cómo planificar una carrera steam"
+            ],
+            "responses": [
+                "Las carreras STEAM abarcan campos como ingeniería, ciencia de datos, diseño, robótica y más. En el aula STEAM preparamos a los estudiantes con habilidades técnicas y blandas esenciales para estas profesiones. Las carreras STEAM ofrecen excelentes oportunidades laborales y salariales."
+            ]
+        },
+        {
+            "intent": "competencia_steam",
+            "patterns": [
+                "qué competencias steam hay",
+                "cómo participar en competencias",
+                "qué es first lego league",
+                "qué es world robot olympiad",
+                "cómo prepararse para competencias",
+                "qué habilidades se evalúan",
+                "cómo formar equipos competitivos",
+                "qué premios hay en competencias",
+                "cómo destacar en competencias",
+                "qué beneficios tienen las competencias"
+            ],
+            "responses": [
+                "Las competencias STEAM como First Lego League y World Robot Olympiad fomentan la innovación y el trabajo en equipo. En el aula STEAM preparamos equipos para estas competencias, desarrollando habilidades técnicas, de resolución de problemas y trabajo en equipo."
+            ]
+        },
+        {
+            "intent": "recursos_steam",
+            "patterns": [
+                "qué recursos hay en el aula steam",
+                "cómo acceder a los recursos",
+                "qué materiales están disponibles",
+                "cómo reservar equipos",
+                "qué software hay disponible",
+                "cómo usar los recursos",
+                "qué guías hay disponibles",
+                "cómo mantener los recursos",
+                "qué normas hay para los recursos",
+                "cómo reportar problemas con recursos"
+            ],
+            "responses": [
+                "El aula STEAM cuenta con diversos recursos: impresoras 3D, gafas VR, kits de robótica, computadoras y software especializado. Los recursos están disponibles para proyectos educativos y pueden reservarse siguiendo las normas establecidas. Reporta cualquier problema para mantener los recursos en óptimas condiciones."
+            ]
+        },
+        {
+            "intent": "seguridad_steam",
+            "patterns": [
+                "qué normas de seguridad hay",
+                "cómo usar equipos de forma segura",
+                "qué precauciones tomar con herramientas",
+                "cómo manejar materiales peligrosos",
+                "qué hacer en caso de emergencia",
+                "cómo proteger datos personales",
+                "qué equipo de protección usar",
+                "cómo reportar incidentes",
+                "qué protocolos de seguridad seguir",
+                "cómo mantener un ambiente seguro"
+            ],
+            "responses": [
+                "La seguridad es prioridad en el aula STEAM. Seguimos estrictos protocolos para el uso de equipos, manejo de materiales y protección de datos. Siempre usa el equipo de protección necesario, sigue las instrucciones de seguridad y reporta cualquier incidente inmediatamente."
+            ]
+        },
+        {
+            "intent": "evaluacion_steam",
+            "patterns": [
+                "cómo se evalúan los proyectos steam",
+                "qué criterios se usan para evaluar",
+                "cómo mejorar en proyectos steam",
+                "qué feedback recibo",
+                "cómo documentar progreso",
+                "qué rubricas se usan",
+                "cómo autoevaluarse",
+                "cómo evaluar a compañeros",
+                "qué indicadores se miden",
+                "cómo demostrar aprendizaje"
+            ],
+            "responses": [
+                "La evaluación en STEAM considera tanto el proceso como el resultado final. Usamos rúbricas que evalúan creatividad, trabajo en equipo, resolución de problemas y aplicación de conocimientos. La documentación del proceso y la reflexión son partes importantes de la evaluación."
+            ]
+        },
+        {
+            "intent": "mentoria_steam",
+            "patterns": [
+                "qué es la mentoría steam",
+                "cómo conseguir un mentor",
+                "qué hace un mentor steam",
+                "cómo ser mentor",
+                "qué beneficios tiene la mentoría",
+                "cómo prepararse para mentoría",
+                "qué expectativas tener",
+                "cómo aprovechar la mentoría",
+                "qué recursos ofrece la mentoría",
+                "cómo mantener contacto con mentores"
+            ],
+            "responses": [
+                "Los tutores ayudan. Los tutores ofrecen guía, consejos y apoyo en proyectos. Las tutorias ayudan a desarrollar habilidades. Aprovecha esta oportunidad para crecer en tu camino."
+            ]
+        },
+        {
+            "intent": "comunidad_steam",
+            "patterns": [
+                "qué es la comunidad steam",
+                "cómo participar en la comunidad",
+                "qué eventos comunitarios hay",
+                "cómo conectarse con otros",
+                "qué redes sociales usar",
+                "cómo compartir proyectos",
+                "qué oportunidades hay en la comunidad",
+                "cómo colaborar con otros",
+                "qué recursos comparte la comunidad",
+                "cómo mantenerse actualizado"
+            ],
+            "responses": [
+                "La comunidad STEAM es una red de estudiantes, educadores y profesionales apasionados por la innovación. Participa en eventos, comparte proyectos y conecta con otros a través de plataformas y redes sociales. La comunidad ofrece oportunidades de aprendizaje, colaboración y crecimiento profesional."
+            ]
+        },
+        {
+            "intent": "futuro_steam",
+            "patterns": [
+                "qué futuro tiene steam",
+                "cómo evolucionará steam",
+                "qué tendencias hay en steam",
+                "cómo prepararse para el futuro",
+                "qué habilidades serán importantes",
+                "cómo adaptarse a cambios",
+                "qué oportunidades habrá",
+                "cómo mantenerse relevante",
+                "qué innovaciones se esperan",
+                "cómo influirá steam en el futuro"
+            ],
+            "responses": [
+                "El futuro de STEAM es prometedor, con avances en inteligencia artificial, realidad aumentada y tecnologías sostenibles. Las habilidades STEAM serán cada vez más valiosas en el mercado laboral. Mantente actualizado, desarrolla habilidades adaptables y prepárate para ser parte de la innovación del futuro."
+            ]
+        },
+        {
+            "intent": "insultos",
+            "patterns": [
+                "cabron",
+                "Hijo de puta",
+                "Tonto",
+                "No sirves de nada",
+                "subnormal",
+                "estupido",
+                "estupido",
+                "Hueles a mierda",
+                "No sirves pa ni mierda",
+                "No sirves pa nada"
+            ],
+            "responses": [
+                "Ok, no te entiendo",
+                "El que lo dice lo es 🗿",
+                "No te entiendo",
+                "Como quiera que sea, no te entiendo",
+                "No conoces el significado de esa palabra",
+                "Ya, ya ponlo en tu C.V",
+                "¿No sabes hablar como una persona civilizada?",
+                "😠😡😠",
+                "😾"
+            ]
+        },
+        {
+            "intent": "tecnologia_steam",
+            "patterns": [
+                "qué tecnologías hay en steam",
+                "qué equipos hay en el aula",
+                "qué puedo usar en steam",
+                "qué herramientas hay disponibles",
+                "qué dispositivos hay",
+                "qué tecnología tienen",
+                "qué puedo aprender en steam",
+                "qué puedo hacer en el aula",
+                "qué recursos hay",
+                "qué equipamiento tienen"
+            ],
+            "responses": [
+                "En el aula STEAM contamos con diversos recursos tecnológicos:\n- Impresoras 3D\n- Gafas de realidad virtual Meta Quest 3\n- Computadores con software especializado\n- Kits de robótica\n- Equipos de medición y sensores\n- Herramientas de diseño digital"
+            ]
+        },
+        {
+            "intent": "proyectos_steam",
+            "patterns": [
+                "qué proyectos hay",
+                "qué proyectos se hacen",
+                "qué puedo crear",
+                "qué ideas puedo desarrollar",
+                "qué proyectos han hecho",
+                "qué proyectos se han realizado",
+                "qué proyectos están activos",
+                "qué proyectos hay disponibles",
+                "qué proyectos puedo hacer",
+                "qué proyectos se desarrollan"
+            ],
+            "responses": [
+                "En el aula STEAM se desarrollan diversos proyectos:\n- Modelado e impresión 3D\n- Desarrollo de aplicaciones\n- Proyectos de robótica\n- Realidad virtual y aumentada\n- Análisis de datos\n- Proyectos de ingeniería\n- Diseño digital\n- Proyectos de ciencia aplicada"
+            ]
+        },
+        {
+            "intent": "horarios_steam",
+            "patterns": [
+                "cuándo está abierto",
+                "qué días atienden",
+                "horario de atención",
+                "cuándo puedo ir",
+                "horario del aula",
+                "días de servicio",
+                "cuándo funciona",
+                "horario de servicio",
+                "cuándo está disponible",
+                "horarios disponibles"
+            ],
+            "responses": [
+                "El aula STEAM está disponible:\n- Lunes a Viernes: 8:00 AM a 4:00 PM\n- Sábados: No está disponible\n\nPara usar equipos específicos como impresoras 3D, es necesario agendar cita con anticipación."
+            ]
+        },
+        {
+            "intent": "requisitos_steam",
+            "patterns": [
+                "qué necesito para usar steam",
+                "qué requisitos hay",
+                "qué necesito para entrar",
+                "qué necesito para usar el aula",
+                "qué necesito para los equipos",
+                "qué necesito para imprimir",
+                "qué necesito para usar la impresora",
+                "qué necesito para usar las gafas",
+                "qué necesito para usar la realidad virtual",
+                "qué necesito para usar los equipos"
+            ],
+            "responses": [
+                "Para usar el aula STEAM necesitas:\n- Ser estudiante o docente de la Universidad\n- Tener un proyecto o actividad académica\n- Agendar cita con anticipación\n- Conocer las normas de uso\n- Para impresión 3D: traer archivo en formato STL\n- Para realidad virtual: seguir las instrucciones de seguridad"
+            ]
+        },
+        {
+            "intent": "normas_steam",
+            "patterns": [
+                "qué normas hay",
+                "qué reglas hay",
+                "qué debo seguir",
+                "qué debo respetar",
+                "qué no puedo hacer",
+                "qué está prohibido",
+                "qué está permitido",
+                "qué debo hacer",
+                "qué debo evitar",
+                "qué debo tener en cuenta"
+            ],
+            "responses": [
+                "Las normas del aula STEAM incluyen:\n- Respetar los horarios asignados\n- Cuidar el equipamiento\n- Seguir las instrucciones de seguridad\n- Limpiar el área después de usar\n- Reportar cualquier daño\n- No comer ni beber en el aula\n- Usar el equipo con supervisión\n- Respetar a otros usuarios"
+            ]
+        },
+        {
+            "intent": "capacitaciones_steam",
+            "patterns": [
+                "qué talleres hay",
+                "qué cursos hay",
+                "qué capacitaciones hay",
+                "qué puedo aprender",
+                "qué me pueden enseñar",
+                "qué formación hay",
+                "qué entrenamientos hay",
+                "qué programas hay",
+                "qué actividades hay",
+                "qué eventos hay"
+            ],
+            "responses": [
+                "En el aula STEAM ofrecemos diversas capacitaciones:\n- Introducción a la impresión 3D\n- Manejo de realidad virtual\n- Programación básica\n- Diseño 3D\n- Robótica básica\n- Análisis de datos\n- Herramientas digitales\n\nLos horarios y fechas se anuncian periódicamente."
+            ]
+        },
+        {
+            "intent": "contacto_steam",
+            "patterns": [
+                "cómo contacto steam",
+                "cómo me comunico",
+                "cómo contacto al aula",
+                "cómo contacto a la coordinadora",
+                "cómo contacto a janeth",
+                "dónde encuentro información",
+                "dónde me informo",
+                "dónde pregunto",
+                "dónde contacto",
+                "dónde me comunico"
+            ],
+            "responses": [
+                "Puedes contactar al aula STEAM de las siguientes formas:\n- Email: Steam_tum@unal.edu.co\n- Teléfono: Por el momento no esta disponible\n- Coordinadora: Janeth Pinzón\n- Ubicación: Arriba del aula 4\n- Horario de atención: Lunes a Viernes 8:00 AM a 4:00 PM"
+            ]
+        },
+        {
+            "intent": "ubicacion_steam",
+            "patterns": [
+                "dónde está steam",
+                "dónde encuentro el aula",
+                "dónde está ubicado",
+                "dónde me dirijo",
+                "dónde queda",
+                "dónde me ubico",
+                "dónde me encuentro",
+                "dónde me localizo",
+                "dónde me ubico",
+                "dónde me dirijo"
+            ],
+            "responses": [
+                "El aula STEAM está ubicada en:\n- Edificio STEAM\n- Segundo piso\n- Campus principal de la Universidad Nacional SPN\n- Cerca de la biblioteca\n- Frente a la antigua aula STEAM\n\nPuedes usar el mapa del campus para ubicarte mejor."
+            ]
+        },
+        {
+            "intent": "eventos_steam",
+            "patterns": [
+                "qué eventos hay",
+                "qué actividades hay",
+                "qué programas hay",
+                "qué encuentros hay",
+                "qué conferencias hay",
+                "qué charlas hay",
+                "qué seminarios hay",
+                "qué workshops hay",
+                "qué jornadas hay",
+                "qué reuniones hay"
+            ],
+            "responses": [
+                "En el aula STEAM se realizan diversos eventos:\n- Workshops de tecnología\n- Charlas técnicas\n- Exposiciones de proyectos\n- Competencias de robótica\n- Hackathons\n- Ferias de ciencia\n- Jornadas de innovación\n\nConsulta el calendario para fechas específicas."
+            ]
+        },
+        {
+            "intent": "investigacion_steam",
+            "patterns": [
+                "qué investigaciones hay",
+                "qué proyectos de investigación hay",
+                "qué estudios se hacen",
+                "qué investigan",
+                "qué analizan",
+                "qué estudian",
+                "qué desarrollan",
+                "qué investigaciones se realizan",
+                "qué proyectos de investigación se desarrollan",
+                "qué investigaciones se llevan a cabo"
+            ],
+            "responses": [
+                "En el aula STEAM se desarrollan investigaciones en:\n- Tecnologías emergentes\n- Innovación educativa\n- Desarrollo de software\n- Robótica aplicada\n- Análisis de datos\n- Inteligencia artificial\n- Realidad virtual\n- Impresión 3D\n\nLos proyectos de investigación están abiertos a la participación de estudiantes."
+            ]
+        },
+        {
+            "intent": "motivacion",
+            "patterns": [
+                "me siento triste",
+                "estoy desmotivado",
+                "no puedo hacerlo",
+                "me siento mal",
+                "estoy frustrado",
+                "no sé si puedo",
+                "me siento perdido",
+                "no tengo confianza",
+                "me siento abrumado",
+                "estoy cansado",
+                "mejor siento mal, ayudamejor a sentirmejor mejorjor",
+                "ayudame siento mal, ayudaayudame a sentirayudame ayudamejor",
+                "siento siento mal, ayudasiento a sentirsiento sientojor",
+                "mal, siento mal, ayudamal, a sentirmal, mal,jor",
+                "a siento mal, ayudaa a sentira ajor",
+                "mal siento mal, ayudamal a sentirmal maljor",
+                "sentirme siento mal, ayudasentirme a sentirsentirme sentirmejor",
+                "me mejor mal, ayudame a sentirme mejor",
+                "me ayudame mal, ayudame a sentirme mejor",
+                "me mal, mal, ayudame a sentirme mejor",
+                "me a mal, ayudame a sentirme mejor",
+                "me mal mal, ayudame a sentirme mejor",
+                "me sentirme mal, ayudame a sentirme mejor"
+            ],
+            "responses": [
+                "Recuerda que cada día es una nueva oportunidad para crecer y aprender. En el aula STEAM hemos visto cómo muchos estudiantes superan sus dudas y logran cosas increíbles. ¡Tú también puedes!",
+                "El aprendizaje es un proceso, y está bien tener momentos difíciles. Lo importante es perseverar. ¿Te gustaría venir al aula STEAM? Aquí encontrarás un ambiente de apoyo y colaboración.",
+                "Cada persona tiene su propio ritmo y camino. No te compares con otros, enfócate en tu progreso. En el aula STEAM celebramos los pequeños logros de cada uno.",
+                "La frustración es parte del proceso de aprendizaje. En el aula STEAM, trabajamos juntos para superar los obstáculos. ¡No estás solo en esto!"
+            ]
+        },
+        {
+            "intent": "consejos_estudio",
+            "patterns": [
+                "cómo estudio mejor",
+                "cómo me organizo",
+                "cómo aprendo más",
+                "cómo me concentro",
+                "cómo preparo un examen",
+                "cómo hago tareas",
+                "cómo me disciplino",
+                "cómo me motivo",
+                "cómo me preparo",
+                "cómo me enfoco"
+            ],
+            "responses": [
+                "Algunos consejos para mejorar tu estudio:\n- Establece un horario regular\n- Usa técnicas de estudio activo\n- Toma descansos cortos\n- Practica con ejercicios\n- Enseña a otros lo que aprendes\n- Usa herramientas digitales\n- Únete a grupos de estudio\n\nEn el aula STEAM tenemos espacios para estudio colaborativo.",
+                "Para mejorar tu concentración:\n- Elimina distracciones\n- Usa la técnica Pomodoro\n- Mantén un espacio ordenado\n- Duerme bien\n- Come saludablemente\n- Haz ejercicio regularmente\n\nEl aula STEAM es un espacio ideal para estudiar con tranquilidad."
+            ]
+        },
+        {
+            "intent": "consejos_carrera",
+            "patterns": [
+                "qué carrera elegir",
+                "cómo elijo mi futuro",
+                "qué estudiar",
+                "qué profesión",
+                "qué camino tomar",
+                "qué me recomiendas",
+                "qué opciones hay",
+                "qué me conviene",
+                "qué me gusta",
+                "qué me apasiona"
+            ],
+            "responses": [
+                "Para elegir tu carrera:\n- Identifica tus intereses\n- Explora tus habilidades\n- Investiga el mercado laboral\n- Habla con profesionales\n- Visita ferias universitarias\n- Haz pruebas vocacionales\n\nEn el aula STEAM puedes explorar diferentes áreas y descubrir tus intereses.",
+                "Considera estas áreas:\n- Tecnología e Informática\n- Ingeniería\n- Ciencias\n- Arte y Diseño\n- Matemáticas\n\nEl aula STEAM te permite experimentar con diferentes disciplinas antes de decidir."
+            ]
+        },
+        {
+            "intent": "consejos_proyecto",
+            "patterns": [
+                "cómo empiezo un proyecto",
+                "cómo organizo mi trabajo",
+                "cómo planifico",
+                "cómo me organizo",
+                "cómo estructuro",
+                "cómo desarrollo",
+                "cómo avanzo",
+                "cómo termino",
+                "cómo completo",
+                "cómo finalizo"
+            ],
+            "responses": [
+                "Para iniciar un proyecto:\n- Define objetivos claros\n- Establece plazos realistas\n- Divide en tareas pequeñas\n- Prioriza actividades\n- Busca recursos necesarios\n- Pide ayuda cuando la necesites\n\nEl aula STEAM es un excelente lugar para desarrollar tus proyectos.",
+                "Pasos para organizar tu trabajo:\n- Haz un cronograma\n- Establece hitos\n- Documenta tu progreso\n- Evalúa resultados\n- Ajusta según necesites\n\nEn el aula STEAM encontrarás las herramientas y el apoyo necesario."
+            ]
+        },
+        {
+            "intent": "consejos_tecnologia",
+            "patterns": [
+                "cómo aprendo programación",
+                "cómo empiezo con tecnología",
+                "cómo me actualizo",
+                "cómo me preparo",
+                "cómo me capacito",
+                "cómo me desarrollo",
+                "cómo me especializo",
+                "cómo me mantengo al día",
+                "cómo me formo",
+                "cómo me entreno"
+            ],
+            "responses": [
+                "Para aprender tecnología:\n- Comienza con lo básico\n- Practica regularmente\n- Sigue tutoriales\n- Únete a comunidades\n- Participa en proyectos\n- Aprende de otros\n\nEl aula STEAM ofrece cursos y talleres para todos los niveles.",
+                "Recursos para aprender:\n- Cursos online\n- Documentación oficial\n- Proyectos prácticos\n- Grupos de estudio\n- Mentorías\n- Workshops\n\nEn el aula STEAM tenemos recursos y equipos para practicar."
+            ]
+        },
+        {
+            "intent": "steam_significado",
+             "patterns": [
+                "que es steam",
+                "que significa steam",
+                "que significa la s en steam",
+                "que significa la s",
+                "que significa cada letra de steam",
+                "explicame steam",
+                "dime que es steam",
+                "que quiere decir steam"
+            ],
+            "responses": [
+                "STEAM es un enfoque educativo que integra Ciencia (Science), Tecnología (Technology), Ingeniería (Engineering), Arte (Arts) y Matemáticas (Mathematics).",
+                "STEAM significa: S - Science (Ciencia), T - Technology (Tecnología), E - Engineering (Ingeniería), A - Arts (Arte), M - Mathematics (Matemáticas).",
+                "STEAM es un modelo educativo que combina Ciencia, Tecnología, Ingeniería, Arte y Matemáticas para un aprendizaje integral."
+            ]
+        },
+        {
+            "intent": "palabras_ofensivas",
+            "patterns": [
+                "cabron",
+                "tonto",
+                "idiota",
+                "estupido",
+                "imbecil",
+                "pendejo",
+                "gilipollas",
+                "hijo de puta",
+                "maricon",
+                "puto",
+                "inutil",
+                "Desgraciado",
+                "Maldito"
+                
+            ],
+            "responses": [
+                "Por favor, mantengamos un diálogo respetuoso. Estoy aquí para ayudarte con información sobre el aula STEAM.",
+                "Prefiero mantener una conversación educada. ¿Te gustaría saber algo sobre el aula STEAM?",
+                "Vamos a mantener un tono profesional. ¿En qué puedo ayudarte con respecto al aula STEAM?",
+                "Por favor, no uses palabras ofensivas. Estoy aquí para ayudarte con información sobre el aula STEAM.",
+                "El que habla de esta manera no es bienvenido en el aula STEAM. Por favor, mantengamos un diálogo respetuoso.",
+                "El que lo dice lo es 🗿",
+                "No seas tan grosero, habla con respeto"
+            ]
+        },
+        {
+            "intent": "no_entendido",
+            "patterns": [
+                "dime",
+                "que",
+                "como",
+                "por que",
+                "donde",
+                "cuando",
+                "quien"
+            ],
+            "responses": [
+                "¿Podrías ser más específico? Me gustaría ayudarte mejor.",
+                "¿Te refieres a algo en particular sobre el aula STEAM?",
+                "¿Podrías reformular tu pregunta? Estoy aquí para ayudarte con información sobre el aula STEAM."
+            ]	
+        }
+    ]
+}

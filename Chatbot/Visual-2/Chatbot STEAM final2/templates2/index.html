@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Locotron - Asistente STEAM UNAL</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">
+                {% if logo_exists %}
+                <img src="{{ url_for('static', filename='img/logo.png') }}" alt="Logo STEAM" id="logo-img">
+                {% else %}
+                <div class="logo-placeholder">
+                    <i class="fas fa-robot"></i>
+                </div>
+                {% endif %}
+                <div>
+                    <h1>Locotron</h1>
+                    <h2>Asistente STEAM UNAL</h2>
+                </div>
+            </div>
+            <div class="theme-selector">
+                <label for="theme-select">Tema:</label>
+                <select id="theme-select" onchange="changeTheme(this.value)">
+                    <option value="light">Modo Claro</option>
+                    <option value="dark">Modo Oscuro</option>
+                    <option value="blue">Tema Azul</option>
+                    <option value="green">Tema Verde</option>
+                    <option value="purple">Tema Morado</option>
+                    <option value="sepia">Modo Sepia</option>
+                </select>
+            </div>
+        </header>
+
+        <div class="chat-container">
+            <div class="chat-messages" id="chat-messages">
+                <div class="message bot">
+                    <div class="message-content">
+                        <p>¡Hola! 👋 Soy Locotron, tu asistente del aula STEAM.</p>
+                        <p>Puedes preguntarme sobre:</p>
+                        <ul>
+                            <li>🔹 Las aulas STEAM</li>
+                            <li>🔹 La Universidad Nacional</li>
+                            <li>🔹 Impresoras 3D</li>
+                            <li>🔹 Coordinadores y personal</li>
+                            <li>🔹 Eventos del aula STEAM</li>
+                        </ul>
+                        <p>Escribe !ayuda para ver los comandos disponibles.</p>
+                    </div>
+                </div>
+                <div class="message bot">
+                    <div class="message-content">
+                        <p>También puedes usar estos comandos especiales:</p>
+                        <ul>
+                            <li>🔹 !ayuda - Ver todos los comandos disponibles</li>
+                            <li>🔹 !eventos - Ver eventos programados</li>
+                            <li>🔹 !login - Acceder como administrador</li>
+                            <li>🔹 !intent - Agregar nuevos patrones de respuesta (admin)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="chat-input-container">
+                <input type="text" id="user-input" placeholder="Escribe tu mensaje aquí...">
+                <button id="send-button" onclick="sendMessage()">
+                    <i class="fas fa-paper-plane"></i>
+                    Enviar
+                </button>
+            </div>
+        </div>
+
+        <footer>
+            <p>&copy; 2025 Aula STEAM SPN Tumaco Universidad Nacional de Colombia. Todos los derechos reservados.</p>
+        </footer>
+    </div>
+
+    <!-- Modal de Login -->
+    <div id="login-modal" class="modal">
+        <div class="modal-content">
+            <h2>Iniciar Sesión</h2>
+            <div class="login-form">
+                <div class="form-group">
+                    <label for="username">Usuario:</label>
+                    <input type="text" id="username" placeholder="Ingresa tu usuario">
+                </div>
+                <div class="form-group">
+                    <label for="password">Contraseña:</label>
+                    <input type="password" id="password" placeholder="Ingresa tu contraseña">
+                </div>
+                <div class="form-buttons">
+                    <button onclick="login()" class="login-btn">Iniciar Sesión</button>
+                    <button onclick="closeLoginModal()" class="cancel-btn">Cancelar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Función para cambiar el tema
+        function changeTheme(theme) {
+            document.body.setAttribute('data-theme', theme);
+            localStorage.setItem('theme', theme);
+        }
+
+        // Cargar tema guardado
+        document.addEventListener('DOMContentLoaded', () => {
+            const savedTheme = localStorage.getItem('theme') || 'light';
+            document.body.setAttribute('data-theme', savedTheme);
+            document.getElementById('theme-select').value = savedTheme;
+        });
+
+        // Función para agregar mensajes al chat
+        function addMessage(message, sender) {
+            const chatMessages = document.getElementById('chat-messages');
+            const messageDiv = document.createElement('div');
+            messageDiv.className = `message ${sender}`;
+            
+            const content = document.createElement('div');
+            content.className = 'message-content';
+            content.innerHTML = message.replace(/\n/g, '<br>');
+            
+            messageDiv.appendChild(content);
+            chatMessages.appendChild(messageDiv);
+            chatMessages.scrollTop = chatMessages.scrollHeight;
+        }
+
+        // Función para enviar mensaje
+        async function sendMessage() {
+            const input = document.getElementById('user-input');
+            const message = input.value.trim();
+            
+            if (!message) return;
+            
+            // Mostrar mensaje del usuario
+            addMessage(message, 'user');
+            input.value = '';
+            
+            try {
+                const response = await fetch('/send_message', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify({ message })
+                });
+                
+                const data = await response.json();
+                
+                if (response.ok) {
+                    // Mostrar respuesta del bot
+                    addMessage(data.response, 'bot');
+                    
+                    // Si requiere login, mostrar el modal
+                    if (data.require_login) {
+                        showLoginModal();
+                    }
+                } else {
+                    addMessage('Lo siento, ha ocurrido un error. Por favor, intenta de nuevo.', 'bot');
+                }
+            } catch (error) {
+                console.error('Error:', error);
+                addMessage('Lo siento, ha ocurrido un error. Por favor, intenta de nuevo.', 'bot');
+            }
+        }
+
+        // Funciones para el modal de login
+        function showLoginModal() {
+            document.getElementById('login-modal').style.display = 'flex';
+        }
+
+        function closeLoginModal() {
+            document.getElementById('login-modal').style.display = 'none';
+        }
+
+        async function login() {
+            const username = document.getElementById('username').value;
+            const password = document.getElementById('password').value;
+
+            try {
+                const response = await fetch('/login', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify({ username, password })
+                });
+
+                const data = await response.json();
+
+                if (response.ok) {
+                    addMessage(data.response, 'bot');
+                    closeLoginModal();
+                } else {
+                    addMessage(data.response, 'bot');
+                }
+            } catch (error) {
+                console.error('Error:', error);
+                addMessage('Lo siento, ha ocurrido un error al intentar iniciar sesión.', 'bot');
+            }
+        }
+
+        // Evento para enviar mensaje con Enter
+        document.getElementById('user-input').addEventListener('keypress', (e) => {
+            if (e.key === 'Enter') {
+                sendMessage();
+            }
+        });
+    </script>
+</body>
+</html> 

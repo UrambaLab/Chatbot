@@ -1,0 +1,13 @@
+{
+    "miembros": [
+        {
+            "nombre": "Santiago Sanchez",
+            "rol": "El mejor de su casa",
+            "descripcion": "Edita videos en el aula STEAM, programador bebe",
+            "proyectos": [
+                "Juego de mesa"
+            ],
+            "fecha_ingreso": "2025-04-23"
+        }
+    ]
+}
